@@ -27,6 +27,8 @@ These translations are machine-made. They will get you through a quest, but expe
 
 The [German pack](https://github.com/Ironship/WordHunterWoW-Dictionary-DE) is the one that has been checked by hand, word by word.
 
+The pack also bundles a quest library (see QuestData/README.md): the MultiLanguage Retail Italian reference library (Italian has no Classic-era client strings), selectable in the quest browser. It never replaces the text your client actually shows.
+
 ## Other languages
 
 There are packs for [French](https://github.com/Ironship/WordHunterWoW-Dictionary-FR), [Spanish](https://github.com/Ironship/WordHunterWoW-Dictionary-ES) and [Portuguese](https://github.com/Ironship/WordHunterWoW-Dictionary-PTBR) too.
