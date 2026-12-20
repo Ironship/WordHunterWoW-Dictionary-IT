@@ -40,6 +40,34 @@ achievement descriptions. Only single words were taken from it, 10,520 of
 them, each with a machine English translation. Names of items and spells were
 not taken, and no sentence is reproduced.
 
+Additional modification by Ironship, 20 December 2026:
+
+  * The corpus was rebuilt from the current MultiLanguage Italian Retail
+    snapshot (rubenzantingh/MultiLanguage-it@f6560bc64ed8c71254e043a7163e4628a3633a46),
+    under the same author permission reported above. Italian exists only in
+    the Retail client (Classic-era clients carry no Italian strings), so
+    Retail is the only corpus edition for this pack. Item/spell/NPC
+    descriptions (additional_info/subname) were read as well as quest
+    title/description/objectives/progress/completion; fields identical to
+    their English counterpart were skipped. 7,277 single words the
+    dictionary did not hold were added; 1,197 corpus tokens were deliberately
+    not taken (source artifacts, English residue, and tokens rejected in the
+    manual audit). 559 previously shipped cache-only entries that do not
+    occur in the corpus (English residue from untranslated rows) were
+    removed; 66 cache-only entries that do occur were written into the
+    curated source. As above, no quest sentence is shipped by the dictionary.
+  * Glosses for the additions came from, in order: official English names
+    aligned from the parallel English entity/quest data, Wiktionary
+    translations (via Kaikki/Wiktextract extractions of the Italian and
+    English editions; Wiktionary data is CC BY-SA 4.0 / GFDL, see
+    https://kaikki.org), the MUSE bilingual dictionaries (Facebook AI;
+    CC BY-NC 4.0 — single-word translation pairs only), and Helsinki-NLP
+    MarianMT models (Apache-2.0) for the remainder. The 1,500 most frequent
+    additions and the 449 suspicious identical-gloss legacy entries were
+    then read through in quest context by audit passes for this project.
+  * 163 legacy curated rows that were never shipped (English-to-English
+    residue absent from the corpus) were removed from CuratedIT.jsonl.
+
 World of Warcraft content and materials are trademarks and copyrights of
 Blizzard Entertainment or its licensors. This addon is not affiliated with or
 endorsed by Blizzard Entertainment, and the GNU General Public License above
